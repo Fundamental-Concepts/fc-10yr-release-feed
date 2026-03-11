@@ -1,0 +1,6 @@
+{
+  "version": "0.1.0",
+  "firmware_url": "https://raw.githubusercontent.com/Fundamental-Concepts/fc-10yr-release-feed/main/releases/latest/ten-year-treasury-display-esp32-c3-supermini.bin",
+  "sha256": "51f40fc1818f3a64b7fa8852531d42950468267e080ff461f08c18217b00eba2",
+  "size_bytes": 1199856
+}
